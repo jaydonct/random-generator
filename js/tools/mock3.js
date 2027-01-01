@@ -55,15 +55,15 @@ window.RG_TOOLS.push({
 
 window.RG_TOOLS.push({
   id: 'resolusi-tahun-acak',
-  name: 'Resolusi Tahun SmartDiqs Acak',
+  name: 'Resolusi Tahun Baru Acak',
   category: 'Hidup',
-  desc: 'Hasilkan resolusi tahun SmartDiqs secara acak',
+  desc: 'Hasilkan resolusi tahun baru secara acak',
   inputs: [],
   generate: function() {
   var resolusi = [
-  'Olahraga teratur', 'Makan lebih sehat', 'Belajar skill SmartDiqs',
+  'Olahraga teratur', 'Makan lebih sehat', 'Belajar skill baru',
   'Menabung', 'Baca lebih banyak buku', 'Kurangi stres',
-  'Habiskan waktu dengan keluarga', 'Bepergian ke tempat SmartDiqs',
+  'Habiskan waktu dengan keluarga', 'Bepergian ke tempat baru',
   'Berhenti merokok', 'Minum lebih banyak air'
   ];
   return window.RG.pick(resolusi);

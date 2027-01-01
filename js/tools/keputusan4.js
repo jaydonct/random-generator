@@ -22,7 +22,7 @@ const GAME_DATA = {
   "Kekuatan utama protagonis sebenarnya adalah kutukan",
   "Semua ingatan karakter utama adalah palsu",
   "Ternyata ada dunia paralel yang terhubung dengan cerita",
-  "Kematian karakter utama hanyalah awal dari petualangan SmartDiqs"
+  "Kematian karakter utama hanyalah awal dari petualangan baru"
   ],
   would_you_rathers: [
   "Mampu terbang tapi hanya bisa berjalan di atas air",

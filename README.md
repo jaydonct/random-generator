@@ -170,11 +170,11 @@ random-generator/
 │  └── style.css  # Stylesheet
 └── js/
   ├── app.js  # Core application
-  └── tools/  # Modul tool (32 file)
+  └── tools/  # Modul tool (28 file)
   ├── angka.js
   ├── angka2.js
   ├── ...
-  └── smartdiqs4.js
+  └── nama4.js
 ```
 
 ## Cara Pakai

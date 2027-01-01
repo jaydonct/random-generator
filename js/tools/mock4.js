@@ -69,7 +69,7 @@ window.RG_TOOLS.push({
   ],
   pekerjaan: [
   'Apa pekerjaan impianmu?',
-  'Apa keterampilan SmartDiqs yang ingin kamu pelajari?',
+  'Apa keterampilan baru yang ingin kamu pelajari?',
   'Apa pencapaian terbesarmu di pekerjaan?',
   'Bagaimana kamu mengatasi stres di tempat kerja?',
   'Apa yang membuatmu bersemangat untuk bekerja?'

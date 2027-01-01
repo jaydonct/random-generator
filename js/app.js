@@ -93,9 +93,11 @@ function renderToolCard(tool) {
   inputElement = `<textarea id="${inputId}" placeholder="${input.label}" ${input.default !== undefined ? `value="${escapeHtml(input.default)}"` : ''}></textarea>`;
   break;
   case 'select':
-  const optionsHtml = input.options.map(opt => 
-  `<option value="${escapeHtml(opt)}" ${opt === input.default ? 'selected' : ''}>${escapeHtml(opt)}</option>`
-  ).join('');
+  const optionsHtml = (input.options || []).map(opt => {
+  const value = (opt !== null && typeof opt === 'object') ? opt.value : opt;
+  const label = (opt !== null && typeof opt === 'object') ? (opt.label !== undefined ? opt.label : opt.value) : opt;
+  return `<option value="${escapeHtml(String(value))}" ${String(value) === String(input.default) ? 'selected' : ''}>${escapeHtml(String(label))}</option>`;
+  }).join('');
   inputElement = `<select id="${inputId}">${optionsHtml}</select>`;
   break;
   case 'number':

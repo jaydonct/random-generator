@@ -80,7 +80,7 @@ window.RG_TOOLS.push({
   'Filipina', 'India', 'Jepang', 'Korea Selatan', 'Tiongkok',
   'Amerika Serikat', 'Kanada', 'Brasil', 'Argentina', 'Meksiko',
   'Jerman', 'Prancis', 'Italia', 'Spanyol', 'Belanda',
-  'Australia', 'Selandia SmartDiqs', 'Afrika Selatan', 'Mesir', 'Nigeria',
+  'Australia', 'Selandia Baru', 'Afrika Selatan', 'Mesir', 'Nigeria',
   'Turki', 'Arab Saudi', 'Uni Emirat Arab', 'Swedia', 'Norwegia',
   'Polandia', 'Portugal', 'Yunani', 'Irlandia', 'Finlandia',
   'Chili', 'Peru', 'Kolombia', 'Pakistan', 'Bangladesh'
